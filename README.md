@@ -8,8 +8,9 @@ I work where code, delivery pipelines and team collaboration meet, and I write a
 ## 🔭 What I'm working on
 
 - **[blog](https://github.com/wouterfennis/blog)**: the source of [woutercompiles.it](https://woutercompiles.it), a Jekyll blog on GitHub Pages
-- **[Aannemersbedrijf-Fennis-Website](https://github.com/wouterfennis/Aannemersbedrijf-Fennis-Website)**: a hand-written HTML/CSS/JS website for a construction company, hosted on GitHub Pages
 - **[TimeForCode](https://github.com/wouterfennis/TimeForCode)**: connecting companies and people who want to donate time and skills to open source
+- **[Slopespace](https://github.com/wouterfennis/Slopespace)**: designing cabinets for rooms with sloped roofs
+- **[Aannemersbedrijf-Fennis-Website](https://github.com/wouterfennis/Aannemersbedrijf-Fennis-Website)**: a hand-written HTML/CSS/JS website for a construction company, hosted on GitHub Pages
 - **[copilot-lab](https://github.com/wouterfennis/copilot-lab)**: hands-on labs for using GitHub Copilot responsibly under real code-quality constraints
 - **[omp-travel-time](https://github.com/wouterfennis/omp-travel-time)**: live, traffic-aware travel time in your Oh My Posh prompt
 
